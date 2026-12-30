@@ -25,7 +25,7 @@ build from it runs offline: Story, Battle Arena for up to four players on one PC
 - 21:9 and 32:9 fill the whole screen, with the HUD in the middle.
 - NVIDIA DLSS, DLAA and DLSS 5 neural rendering, AMD FSR, MSAA and anisotropic filtering.
 - PlayStation buttons or your keyboard keys in the game's own menus and battles.
-- Two faults of the original are fixed: a loading screen that could wait for ever, and characters missing from Select Character.
+- A loading screen that could wait for ever on a PC no longer does.
 
 In a battle, straight from the game in 4K:
 
