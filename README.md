@@ -13,12 +13,15 @@ The same file is under [Releases](https://github.com/ChunchunQ/bakugan-pc/releas
 **You need your own Bakugan Battle Brawlers disc for Xbox 360** (USA) and a legal copy made from it. This project contains no game
 files. Please do not ask for them here.
 
-The ready build also has online battles, which the game never had: 1 on 1 and 2 on 2 through [NOBK Online](https://nobkonline.com/bakugan/).
-It also has a settings panel (F1), Turkish texts and automatic updates. **This repository is the port without those parts**, so what you
-build from it runs offline: Story, Battle Arena for up to four players on one PC, Tutorial and My Room.
+The ready build is the whole port: online battles, the settings panel (F1), Turkish texts and automatic updates. **This repository is the
+port without those parts**, so what you build from it runs offline: Story, Battle Arena for up to four players on one PC, Tutorial and
+My Room.
 
 ## What it does
 
+- **Online multiplayer, which the game never had** (in the ready build): 1 on 1 and 2 on 2 battles through
+  [NOBK Online](https://nobkonline.com/bakugan/). ONLINE is a row of the game's own main menu, with ranked quick matches, rooms with a
+  code, invitations for friends and a ranking. An account is free.
 - Real 60 FPS, up to 240. The game moves in 30 steps a second and still does, so its speed and rules are unchanged; ReGPU draws the
   pictures between the steps from the game's own geometry.
 - Up to 4K. The 3D scene is drawn at full width instead of the console's 1120 x 584.
@@ -26,6 +29,10 @@ build from it runs offline: Story, Battle Arena for up to four players on one PC
 - NVIDIA DLSS, DLAA and DLSS 5 neural rendering, AMD FSR, MSAA and anisotropic filtering.
 - PlayStation buttons or your keyboard keys in the game's own menus and battles.
 - A loading screen that could wait for ever on a PC no longer does.
+
+The ONLINE screen of the ready build:
+
+![The ONLINE screen: 1 on 1 and 2 on 2](docs/img/online.jpg)
 
 In a battle, straight from the game in 4K:
 
