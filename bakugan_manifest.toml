@@ -1,0 +1,11 @@
+# Bakugan Battle Brawlers (Xbox 360, USA, Title ID 41560857, v0.0.0.1) -> PC, ReXGlue static recompilation. Codegen: codegen.bat.
+
+[project]
+name = "bakugan"
+sdk_version = "0.10.0"
+game_root = "assets"
+
+[entrypoint]
+file_path = "assets/default.xex"
+out_directory_path = "generated/default"
+includes = ["config/bakugan_overrides.toml", "config/functions.toml", "config/gap_funcs.toml"]

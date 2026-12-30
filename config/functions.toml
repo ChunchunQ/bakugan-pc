@@ -1,0 +1,114 @@
+# Functions the analysis does not register by itself (first codegen, 25 Dec 2026)
+[functions]
+0x82133778 = { size = 0x38 }  # loop with its tail behind the return
+0x82133B78 = { size = 0x38 }  # loop with its tail behind the return
+0x8213D1D0 = { size = 0x4C }  # loop with its tail behind the return
+0x8213DA40 = { size = 0x30 }  # loop with its tail behind the return
+0x8214EEF0 = { size = 0x38 }  # loop with its tail behind the return
+0x8214EF28 = { size = 0x4C }  # loop with its tail behind the return
+0x8214EFE0 = { size = 0x38 }  # loop with its tail behind the return
+0x8214F018 = { size = 0x4C }  # loop with its tail behind the return
+0x8214F0D0 = { size = 0x38 }  # loop with its tail behind the return
+0x8214F108 = { size = 0x4C }  # loop with its tail behind the return
+0x8214F1C0 = { size = 0x4C }  # loop with its tail behind the return
+0x8214F278 = { size = 0x38 }  # loop with its tail behind the return
+0x8214F318 = { size = 0x38 }  # loop with its tail behind the return
+0x8214F350 = { size = 0x4C }  # loop with its tail behind the return
+0x8214F408 = { size = 0x38 }  # loop with its tail behind the return
+0x8214F4A8 = { size = 0x38 }  # loop with its tail behind the return
+0x8214F548 = { size = 0x38 }  # loop with its tail behind the return
+0x8214F5E8 = { size = 0x4C }  # loop with its tail behind the return
+0x82152160 = { size = 0x38 }  # loop with its tail behind the return
+0x82152240 = { size = 0x38 }  # loop with its tail behind the return
+0x82152320 = { size = 0x38 }  # loop with its tail behind the return
+0x82152408 = { size = 0x30 }  # loop with its tail behind the return
+0x821524E0 = { size = 0x38 }  # loop with its tail behind the return
+0x821525C0 = { size = 0x38 }  # loop with its tail behind the return
+0x821526A0 = { size = 0x38 }  # loop with its tail behind the return
+0x82152780 = { size = 0x38 }  # loop with its tail behind the return
+0x82152860 = { size = 0x38 }  # loop with its tail behind the return
+0x82152908 = { size = 0x30 }  # loop with its tail behind the return
+0x82161598 = { size = 0x4C }  # loop with its tail behind the return
+0x82161650 = { size = 0x4C }  # loop with its tail behind the return
+0x82161708 = { size = 0x4C }  # loop with its tail behind the return
+0x82162130 = { size = 0x30 }  # loop with its tail behind the return
+0x82162210 = { size = 0x30 }  # loop with its tail behind the return
+0x821622F0 = { size = 0x30 }  # loop with its tail behind the return
+0x82177920 = { size = 0x38 }  # loop with its tail behind the return
+0x821779C0 = { size = 0x38 }  # loop with its tail behind the return
+0x82177A60 = { size = 0x38 }  # loop with its tail behind the return
+0x821787E8 = { size = 0x38 }  # loop with its tail behind the return
+0x821788C8 = { size = 0x38 }  # loop with its tail behind the return
+0x821789A8 = { size = 0x38 }  # loop with its tail behind the return
+0x82186718 = { size = 0x38 }  # loop with its tail behind the return
+0x821867B8 = { size = 0x38 }  # loop with its tail behind the return
+0x821867F0 = { size = 0x30 }  # loop with its tail behind the return
+0x82186820 = { size = 0x38 }  # loop with its tail behind the return
+0x821A44B8 = { size = 0x4C }  # loop with its tail behind the return
+0x821A49E8 = { size = 0x30 }  # loop with its tail behind the return
+0x821A64B0 = { size = 0x4C }  # loop with its tail behind the return
+0x821A6A28 = { size = 0x30 }  # loop with its tail behind the return
+0x821C4CD0 = { size = 0x38 }  # loop with its tail behind the return
+0x821C5118 = { size = 0x4C }  # loop with its tail behind the return
+0x821E2A68 = { size = 0x5C }  # loop with its tail behind the return
+0x821E3C00 = { size = 0x38 }  # loop with its tail behind the return
+0x821E3CD0 = { size = 0x38 }  # loop with its tail behind the return
+0x821E4628 = { size = 0x38 }  # loop with its tail behind the return
+0x821E4B58 = { size = 0x4C }  # loop with its tail behind the return
+0x8220B1E0 = { size = 0x38 }  # loop with its tail behind the return
+0x8220B378 = { size = 0x4C }  # loop with its tail behind the return
+0x82219F10 = { size = 0x4C }  # loop with its tail behind the return
+0x8221A130 = { size = 0x38 }  # loop with its tail behind the return
+0x8221A168 = { size = 0x30 }  # loop with its tail behind the return
+0x8221B558 = { size = 0x4C }  # loop with its tail behind the return
+0x822C9260 = { size = 0x38 }  # loop with its tail behind the return
+0x822C9298 = { size = 0x38 }  # loop with its tail behind the return
+0x822C9920 = { size = 0x38 }  # loop with its tail behind the return
+0x822C9958 = { size = 0x4C }  # loop with its tail behind the return
+0x822C99E0 = { size = 0x38 }  # loop with its tail behind the return
+0x822C9A18 = { size = 0x4C }  # loop with its tail behind the return
+0x822C9AA0 = { size = 0x38 }  # loop with its tail behind the return
+0x822C9ED8 = { size = 0x4C }  # loop with its tail behind the return
+0x822C9F60 = { size = 0x4C }  # loop with its tail behind the return
+0x822C9FE8 = { size = 0x4C }  # loop with its tail behind the return
+0x82345B08 = { size = 0x38 }  # loop with its tail behind the return
+0x82345B40 = { size = 0x4C }  # loop with its tail behind the return
+0x82345CF0 = { size = 0x4C }  # loop with its tail behind the return
+0x82357010 = { size = 0x38 }  # loop with its tail behind the return
+0x8235A828 = { size = 0x124 }  # thunk target
+0x8235E278 = { size = 0x38 }  # loop with its tail behind the return
+0x8235E2B0 = { size = 0x30 }  # loop with its tail behind the return
+0x8235E2E0 = { size = 0x38 }  # loop with its tail behind the return
+0x8235E318 = { size = 0x30 }  # loop with its tail behind the return
+0x8235E348 = { size = 0x38 }  # loop with its tail behind the return
+0x8235E380 = { size = 0x30 }  # loop with its tail behind the return
+0x8235E3B0 = { size = 0x38 }  # loop with its tail behind the return
+0x8235E3E8 = { size = 0x30 }  # loop with its tail behind the return
+0x8235E418 = { size = 0x38 }  # loop with its tail behind the return
+0x8235E450 = { size = 0x30 }  # loop with its tail behind the return
+0x8235E480 = { size = 0x38 }  # loop with its tail behind the return
+0x8235E658 = { size = 0x38 }  # loop with its tail behind the return
+0x8235F518 = { size = 0x38 }  # loop with its tail behind the return
+0x8239E540 = { size = 0x38 }  # loop with its tail behind the return
+0x8239E578 = { size = 0x4C }  # loop with its tail behind the return
+0x8239E790 = { size = 0x4C }  # loop with its tail behind the return
+0x823A4750 = { size = 0x38 }  # loop with its tail behind the return
+0x823A4788 = { size = 0x38 }  # loop with its tail behind the return
+0x823A47C0 = { size = 0x4C }  # loop with its tail behind the return
+0x823ABA40 = { size = 0x4C }  # loop with its tail behind the return
+0x823ABAC8 = { size = 0x4C }  # loop with its tail behind the return
+0x823B3198 = { size = 0x4C }  # loop with its tail behind the return
+0x823B8B80 = { size = 0x38 }  # loop with its tail behind the return
+0x823B8D18 = { size = 0x4C }  # loop with its tail behind the return
+0x823C4DA8 = { size = 0x30 }  # loop with its tail behind the return
+0x823C5318 = { size = 0x30 }  # loop with its tail behind the return
+0x823C9A28 = { size = 0x38 }  # loop with its tail behind the return
+0x823CA528 = { size = 0x38 }  # loop with its tail behind the return
+0x823CA560 = { size = 0x4C }  # loop with its tail behind the return
+0x823FDA08 = { size = 0x8 }  # thunk target
+0x8240AD90 = { size = 0x4 }  # thunk target
+0x8240C7B8 = { size = 0x4 }  # thunk target
+0x8240DBE8 = { size = 0x4 }  # thunk target
+0x821B25C8 = { size = 0x78 }  # its own branches were cut off ("Unresolved branch"): crash at the end of a battle, 25 Dec
+0x824089A0 = { size = 0x44 }  # same
+0x82770818 = { size = 0x3C }  # same

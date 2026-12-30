@@ -1,0 +1,31 @@
+# Found in default.xex itself (25 Dec 2026): setjmp saves f14.. to r3, longjmp loads them from r7 = r3
+setjmp_address = 0x828B3870
+longjmp_address = 0x828B3550
+
+# [lostwake] src/bakugan_fixes.cpp: the timeout (r4) of the readers' WaitForSingleObject
+[[midasm_hook]]
+name = "BakuganReaderWaitHook"
+address = 0x8212FC20
+registers = ["r4"]
+
+[[midasm_hook]]
+name = "BakuganReaderWaitHook"
+address = 0x821348E8
+registers = ["r4"]
+
+# [pcwords] src/bakugan_text_patch.cpp: a text table is opened
+[[midasm_hook]]
+name = "BakuganTextTableHook"
+address = 0x8212EDB8
+registers = ["r4"]
+
+# [zeroheap] src/bakugan_fixes.cpp: every new block starts as zeros
+[[midasm_hook]]
+name = "BakuganNewSizeHook"
+address = 0x823DCE98
+registers = ["r3"]
+
+[[midasm_hook]]
+name = "BakuganNewBlockHook"
+address = 0x823DCEA4
+registers = ["r11"]
